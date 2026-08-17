@@ -83,7 +83,7 @@ export default function Footer() {
             </a>
 
             <a
-              href="/gallery"
+              href="/#gallery"
               className="hover:text-red-500 transition"
             >
               Gallery
