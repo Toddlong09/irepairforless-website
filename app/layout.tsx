@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 
 import { Geist, Geist_Mono } from "next/font/google";
@@ -22,10 +23,35 @@ export const metadata: Metadata = {
     apple: "/favicon.png",
   },
 
-  title: "iRepairForLess | Mobile Phone & Apple Device Repair",
+  title: "iRepairForLess | Mobile Device Repair",
 
   description:
-    "Professional mobile phone and Apple device repair throughout Orlando and Central Florida. Fast, convenient repairs at your home, office, or location.",
+    "Professional mobile device repair throughout Orlando and Central Florida. Convenient mobile repairs for phones, tablets, and computers.",
+
+  openGraph: {
+    type: "website",
+    url: "https://irepairforless.com/",
+    siteName: "iRepairForLess",
+    title: "iRepairForLess | Mobile Device Repair",
+    description:
+      "Professional mobile device repair throughout Orlando and Central Florida.",
+    images: [
+      {
+        url: "/images/irepairforless-share.jpg.jpg",
+        width: 1536,
+        height: 1024,
+        alt: "iRepairForLess mobile device repair serving Central Florida",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "iRepairForLess | Mobile Device Repair",
+    description:
+      "Professional mobile device repair throughout Orlando and Central Florida.",
+    images: ["/images/irepairforless-share.jpg.jpg"],
+  },
 
   alternates: {
     canonical: "/",
