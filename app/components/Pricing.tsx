@@ -20,8 +20,8 @@ const services = [
     description:
       "Having trouble charging or connecting your iPhone? Request an assessment for charging port issues.",
     image:
-      "/images/charging-port-iphone.jpeg",
-    alt: "Close-up photograph of the bottom edge of an iPhone showing its Lightning charging port and speaker grilles",
+      "https://images.pexels.com/photos/32932370/pexels-photo-32932370.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    alt: "Close-up photograph of a smartphone USB-C charging port and speaker grille",
   },
   {
     title: "MacBook Repair",
