@@ -23,6 +23,14 @@ const services = [
       "https://media-assets.vanityfair.it/photos/614daae2ef12e1efaa70dc4a/1%3A1/w_858%2Ch_858%2Cc_limit/iphone2.jpg",
     alt: "Close-up photograph of the bottom edge of an iPhone showing its Lightning charging port and speaker grilles",
   },
+  {
+    title: "MacBook Repair",
+    description:
+      "Need a MacBook screen replacement, battery service, or help with another issue? Contact us for repair options and a quote.",
+    image:
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85",
+    alt: "Modern MacBook laptop displayed on a dark desk",
+  },
 ];
 
 export default function Pricing() {
@@ -38,7 +46,7 @@ export default function Pricing() {
           Contact us for a quote based on your device and repair needs.
         </p>
 
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 md:grid-cols-2">
           {services.map((service) => (
             <article
               key={service.title}
