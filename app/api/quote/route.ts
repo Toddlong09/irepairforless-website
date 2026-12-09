@@ -22,6 +22,7 @@ export async function POST(request: Request) {
       servicePreference,
       device,
       model,
+      modelNumber,
       repair,
       description,
     } = body;
@@ -35,7 +36,8 @@ export async function POST(request: Request) {
       !servicePreference ||
       !device ||
       !model ||
-      !repair
+      !repair ||
+      ((device === "iPad" || device === "MacBook") && !/^A[0-9]{4}$/.test(modelNumber || ""))
     ) {
       return NextResponse.json(
         { error: "Please complete all required fields." },
@@ -132,6 +134,11 @@ export async function POST(request: Request) {
           </p>
 
           <p>
+            <strong>Model Number:</strong>
+            ${modelNumber || "Not provided"}
+          </p>
+
+          <p>
             <strong>Repair Needed:</strong>
             ${repair}
           </p>
@@ -187,6 +194,7 @@ export async function POST(request: Request) {
             `Location: ${city}, ${zipCode}\n` +
             `Service: ${servicePreference}\n` +
             `Device: ${model}\n` +
+            `Model Number: ${modelNumber || "Not provided"}\n` +
             `Repair: ${repair}\n\n` +
             `Check your email for full details.`,
 
