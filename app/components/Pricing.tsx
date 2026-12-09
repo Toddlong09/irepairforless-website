@@ -1,8 +1,8 @@
 const services = [
   {
-    title: "Screen Repair",
+    title: "iPhone & iPad Screen Repair",
     description:
-      "Cracked, damaged, or unresponsive display? Ask about professional screen replacement for your device.",
+      "Cracked, damaged, or unresponsive display? Ask about screen and glass replacement options for your device.",
     image:
       "https://images.pexels.com/photos/31884550/pexels-photo-31884550.jpeg?auto=compress&cs=tinysrgb&w=1200",
     alt: "Close-up photograph of a smartphone with a cracked screen resting on a blue repair mat; no people shown",
@@ -10,15 +10,15 @@ const services = [
   {
     title: "Battery Replacement",
     description:
-      "If your battery drains quickly or no longer holds a charge, contact us to discuss replacement options.",
+      "If your device drains quickly or no longer holds a charge, contact us to discuss battery replacement options.",
     image:
       "https://images.pexels.com/photos/31862950/pexels-photo-31862950.jpeg?auto=compress&cs=tinysrgb&w=1200",
     alt: "Opened smartphone with its battery and internal components arranged on a blue repair mat with tools; no people shown",
   },
   {
-    title: "Charging Port Repair",
+    title: "iPhone Charging Port Repair",
     description:
-      "Having trouble charging or connecting your device? Request an assessment for charging port issues.",
+      "Having trouble charging or connecting your iPhone? Request an assessment for charging port issues.",
     image:
       "https://media-assets.vanityfair.it/photos/614daae2ef12e1efaa70dc4a/1%3A1/w_858%2Ch_858%2Cc_limit/iphone2.jpg",
     alt: "Close-up photograph of the bottom edge of an iPhone showing its Lightning charging port and speaker grilles",
@@ -26,7 +26,7 @@ const services = [
   {
     title: "MacBook Repair",
     description:
-      "Need a MacBook screen replacement, battery service, or help with another issue? Contact us for repair options and a quote.",
+      "Need a MacBook screen replacement, battery service, or help with another issue? Contact us to discuss available repair options.",
     image:
       "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85",
     alt: "Modern MacBook laptop displayed on a dark desk",
@@ -35,18 +35,15 @@ const services = [
 
 export default function Pricing() {
   return (
-    <section className="bg-zinc-950 px-6 py-24">
+    <section id="services" className="bg-zinc-950 px-6 py-20">
       <div className="mx-auto max-w-6xl">
         <h2 className="mb-4 text-center text-4xl font-bold md:text-5xl">
-          Popular Repair Services
+          Devices & Repair Services
         </h2>
-
-        <p className="mb-16 text-center text-zinc-400">
-          Professional mobile device repairs at your location throughout Central Florida.
-          Contact us for a quote based on your device and repair needs.
+        <p className="mb-14 text-center text-zinc-400">
+          Repair options for iPhone, iPad, and MacBook. Contact us for a quote based on your device and its condition.
         </p>
-
-        <div className="grid gap-8 md:grid-cols-2">
+        <div className="grid gap-7 md:grid-cols-2">
           {services.map((service) => (
             <article
               key={service.title}
@@ -59,9 +56,7 @@ export default function Pricing() {
                   loading="lazy"
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
               </div>
-
               <div className="p-7">
                 <h3 className="mb-3 text-2xl font-bold text-white">
                   {service.title}
