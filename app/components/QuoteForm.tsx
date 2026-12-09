@@ -47,6 +47,19 @@ const deviceModels: Record<string, string[]> = {
   ],
 
   iPad: [
+    "iPad Pro 13-inch (M4)",
+    "iPad Pro 13-inch (M5)",
+    "iPad Pro 11-inch (M4)",
+    "iPad Pro 11-inch (M5)",
+    "iPad Pro 13-inch (M4)",
+    "iPad Pro 12.9-inch (6th Gen)",
+    "iPad Pro 12.9-inch (5th Gen)",
+    "iPad Pro 12.9-inch (4th Gen)",
+    "iPad Pro 12.9-inch (3rd Gen)",
+    "iPad Pro 11-inch (4th Gen)",
+    "iPad Pro 11-inch (3rd Gen)",
+    "iPad Pro 11-inch (2nd Gen)",
+    "iPad Pro 11-inch (1st Gen)",
     "iPad (11th Gen)",
     "iPad (10th Gen)",
     "iPad (9th Gen)",
@@ -69,6 +82,34 @@ const deviceModels: Record<string, string[]> = {
     "iPad Pro 10.5-inch",
     "iPad Pro 9.7-inch",
     "Other iPad",
+  ],
+
+  MacBook: [
+    "MacBook Air 13-inch (M5)",
+    "MacBook Air 15-inch (M5)",
+    "MacBook Air 13-inch (M4)",
+    "MacBook Air 15-inch (M4)",
+    "MacBook Air 13-inch (M3)",
+    "MacBook Air 15-inch (M3)",
+    "MacBook Air 15-inch (M2)",
+    "MacBook Air 13-inch (M2)",
+    "MacBook Air 13-inch (M1)",
+    "MacBook Air (Intel)",
+    "MacBook Pro 14-inch (M5)",
+    "MacBook Pro 16-inch (M5)",
+    "MacBook Pro 14-inch (M4)",
+    "MacBook Pro 16-inch (M4)",
+    "MacBook Pro 14-inch (M3)",
+    "MacBook Pro 16-inch (M3)",
+    "MacBook Pro 14-inch (M2)",
+    "MacBook Pro 16-inch (M2)",
+    "MacBook Pro 13-inch (M2)",
+    "MacBook Pro 14-inch (M1)",
+    "MacBook Pro 16-inch (M1)",
+    "MacBook Pro 13-inch (M1)",
+    "MacBook Pro (Intel)",
+    "MacBook (12-inch)",
+    "Other MacBook",
   ],
 
   "Apple Watch": [
@@ -358,6 +399,7 @@ export default function QuoteForm() {
 
               <option value="iPhone">iPhone</option>
               <option value="iPad">iPad</option>
+              <option value="MacBook">MacBook</option>
               <option value="Apple Watch">Apple Watch</option>
               <option value="AirPods">AirPods</option>
               <option value="Other">Other</option>
