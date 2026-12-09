@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { CreditCard, Mail, MapPin, Phone } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -42,6 +42,15 @@ export default function Contact() {
             <h3 className="mt-5 text-xl font-semibold text-white">Service Area</h3>
             <p className="mt-3 text-zinc-300">Orlando &amp; Central Florida</p>
           </div>
+        </div>
+
+        <div className="mx-auto mt-8 flex max-w-xl items-center justify-center gap-3 rounded-2xl border border-zinc-800 bg-zinc-900/70 px-5 py-4 text-zinc-300">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-red-500/25 bg-red-500/10 text-red-500">
+            <CreditCard size={22} strokeWidth={1.8} aria-hidden="true" />
+          </span>
+          <p className="text-sm font-medium sm:text-base">
+            We accept debit and credit card payments.
+          </p>
         </div>
 
         <a
