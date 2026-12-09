@@ -7,11 +7,19 @@ const serviceAreas = [
   },
   {
     county: "Orange County",
-    cities: ["Orlando", "Winter Park", "Apopka", "Ocoee"],
+    cities: ["Orlando", "Winter Park", "Apopka", "Ocoee", "Winter Garden"],
   },
   {
     county: "Osceola County",
     cities: ["Kissimmee", "St. Cloud"],
+  },
+  {
+    county: "Seminole County",
+    cities: ["Altamonte Springs", "Sanford"],
+  },
+  {
+    county: "Lake County",
+    cities: ["Clermont"],
   },
 ];
 
@@ -28,7 +36,7 @@ export default function ServiceAreaWarranty() {
           </h2>
           <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-zinc-400 sm:text-lg">
             iRepairForLess provides convenient mobile Apple-device repair
-            throughout Polk, Orange, and Osceola Counties. We come to your
+            throughout Polk, Orange, Osceola, Seminole, and Lake Counties. We come to your
             home, office, or another agreed-upon location.
           </p>
         </div>
@@ -70,7 +78,7 @@ export default function ServiceAreaWarranty() {
           <div className="min-h-[340px] border-t border-zinc-800 bg-zinc-800 lg:min-h-full lg:border-l lg:border-t-0">
             <iframe
               title="Map of the Central Florida service area for iRepairForLess"
-              src="https://www.google.com/maps?q=Polk+County,+Orange+County,+and+Osceola+County,+Florida&output=embed"
+              src="https://www.google.com/maps?q=Polk+County,+Orange+County,+Osceola+County,+Seminole+County,+and+Lake+County,+Florida&output=embed"
               className="h-full min-h-[340px] w-full border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
