@@ -133,6 +133,7 @@ const deviceModels: Record<string, string[]> = {
 
 export default function QuoteForm() {
   const [device, setDevice] = useState("");
+  const [modelNumber, setModelNumber] = useState("");
 
   const [status, setStatus] = useState<
     "idle" | "sending" | "success" | "error"
@@ -158,6 +159,7 @@ export default function QuoteForm() {
       servicePreference: formData.get("servicePreference"),
       device: formData.get("device"),
       model: formData.get("model"),
+      modelNumber: formData.get("modelNumber"),
       repair: formData.get("repair"),
       description: formData.get("description"),
     };
@@ -187,6 +189,7 @@ export default function QuoteForm() {
 
       form.reset();
       setDevice("");
+      setModelNumber("");
     } catch (error) {
       console.error(error);
 
@@ -421,6 +424,32 @@ export default function QuoteForm() {
                   </option>
                 ))}
               </select>
+            </div>
+          )}
+
+          {(device === "iPad" || device === "MacBook") && (
+            <div className="rounded-2xl border border-red-500/25 bg-red-950/20 p-5">
+              <label htmlFor="modelNumber" className="mb-2 block text-sm font-semibold">
+                Model Number (A####) *
+              </label>
+              <input
+                id="modelNumber"
+                name="modelNumber"
+                type="text"
+                value={modelNumber}
+                onChange={(event) => setModelNumber(event.target.value.toUpperCase())}
+                pattern="A[0-9]{4}"
+                maxLength={5}
+                minLength={5}
+                placeholder="Example: A####"
+                title="Enter the model number starting with A followed by four numbers."
+                required
+                autoCapitalize="characters"
+                className="w-full rounded-xl border border-zinc-700 bg-zinc-800 p-4 uppercase outline-none focus:border-red-500"
+              />
+              <p className="mt-3 text-sm leading-6 text-zinc-400">
+                This number starts with A followed by four numbers (for example, A####). You can find it printed on the back of your iPad or MacBook.
+              </p>
             </div>
           )}
 
