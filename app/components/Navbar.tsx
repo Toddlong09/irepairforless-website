@@ -78,18 +78,6 @@ export default function Navbar() {
 
           </a>
 
-          <a
-
-            href="#quote"
-
-            className="hover:text-red-500 transition"
-
-          >
-
-            Get a Quote
-
-          </a>
-
         </div>
 
         <a
