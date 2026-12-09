@@ -58,7 +58,7 @@ export default function Hero() {
 
               <a
 
-                href="#quote"
+                href="#contact"
 
                 className="border-2 border-white hover:border-red-500 hover:text-red-500 px-8 py-4 rounded-full font-bold transition"
 
