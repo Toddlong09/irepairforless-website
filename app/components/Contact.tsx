@@ -1,58 +1,56 @@
+import { Mail, MapPin, Phone } from "lucide-react";
+
 export default function Contact() {
   return (
-    <section id="contact" className="bg-black py-24 px-6">
-    
-      <div className="max-w-6xl mx-auto px-6 text-center">
-
-        <h2 className="text-5xl font-bold">
+    <section id="contact" className="bg-black px-6 py-20 md:py-24">
+      <div className="mx-auto max-w-6xl text-center">
+        <h2 className="text-4xl font-bold md:text-5xl">
           Contact <span className="text-red-500">iRepairForLess</span>
         </h2>
 
-        <p className="text-gray-400 mt-4">
+        <p className="mt-4 text-gray-400">
           Professional mobile Apple device repairs throughout Central Florida.
         </p>
 
-        <div className="grid md:grid-cols-3 gap-8 mt-14">
+        <div className="mt-12 grid gap-6 md:grid-cols-3">
+          <a
+            href="tel:+14076843730"
+            className="group rounded-2xl border border-zinc-800 bg-zinc-900 p-8 transition duration-300 hover:-translate-y-1 hover:border-red-500/60"
+          >
+            <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-red-500/25 bg-red-500/10 text-red-500 transition group-hover:bg-red-500/15">
+              <Phone size={25} strokeWidth={1.8} aria-hidden="true" />
+            </span>
+            <h3 className="mt-5 text-xl font-semibold text-white">Call</h3>
+            <p className="mt-3 text-lg text-zinc-300">(407) 684-3730</p>
+          </a>
 
-          <div className="bg-zinc-900 rounded-2xl p-8 border border-zinc-800">
-            <h3 className="text-red-500 text-xl font-bold">
-              📞 Call
-            </h3>
+          <a
+            href="mailto:iRepairForLess@gmail.com"
+            className="group rounded-2xl border border-zinc-800 bg-zinc-900 p-8 transition duration-300 hover:-translate-y-1 hover:border-red-500/60"
+          >
+            <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-red-500/25 bg-red-500/10 text-red-500 transition group-hover:bg-red-500/15">
+              <Mail size={25} strokeWidth={1.8} aria-hidden="true" />
+            </span>
+            <h3 className="mt-5 text-xl font-semibold text-white">Email</h3>
+            <p className="mt-3 break-all text-zinc-300">iRepairForLess@gmail.com</p>
+          </a>
 
-            <p className="mt-4 text-lg">
-              (407) 684-3730
-            </p>
+          <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-8">
+            <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-red-500/25 bg-red-500/10 text-red-500">
+              <MapPin size={25} strokeWidth={1.8} aria-hidden="true" />
+            </span>
+            <h3 className="mt-5 text-xl font-semibold text-white">Service Area</h3>
+            <p className="mt-3 text-zinc-300">Orlando &amp; Central Florida</p>
           </div>
-
-          <div className="bg-zinc-900 rounded-2xl p-8 border border-zinc-800">
-            <h3 className="text-red-500 text-xl font-bold">
-              ✉ Email
-            </h3>
-
-            <p className="mt-4 break-all">
-              iRepairForLess@gmail.com
-            </p>
-          </div>
-
-          <div className="bg-zinc-900 rounded-2xl p-8 border border-zinc-800">
-            <h3 className="text-red-500 text-xl font-bold">
-              📍 Service Area
-            </h3>
-
-            <p className="mt-4">
-              Orlando & Central Florida
-            </p>
-          </div>
-
         </div>
 
         <a
-          href="tel:4076843730"
-          className="inline-block mt-12 bg-red-600 hover:bg-red-700 px-10 py-4 rounded-full font-bold transition"
+          href="tel:+14076843730"
+          className="mt-10 inline-flex items-center justify-center rounded-full bg-red-600 px-10 py-4 font-semibold text-white transition hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-500"
         >
+          <Phone size={18} strokeWidth={2} className="mr-2" aria-hidden="true" />
           Call Now
         </a>
-
       </div>
     </section>
   );
