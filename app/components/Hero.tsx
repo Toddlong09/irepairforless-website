@@ -1,3 +1,5 @@
+import { Van } from "lucide-react";
+
 export default function Hero() {
   return (
     <section className="relative isolate overflow-hidden bg-black text-white">
@@ -9,10 +11,15 @@ export default function Hero() {
       <div className="mx-auto max-w-7xl px-5 pb-20 pt-40 sm:px-8 sm:pb-24 sm:pt-36">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div className="min-w-0">
-            <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-red-300 sm:text-sm">
+            <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-red-300 sm:text-sm">
               <span className="h-2 w-2 rounded-full bg-red-500" />
               Serving Central Florida Since 2011
             </span>
+
+            <div className="mb-6 inline-flex max-w-full items-center gap-3 rounded-full border border-red-500/30 bg-red-950/40 px-4 py-2.5 text-sm font-medium text-red-300 sm:px-5 sm:text-base">
+              <Van size={23} strokeWidth={1.9} className="shrink-0" aria-hidden="true" />
+              <span>Fully mobile — we come to you throughout Central Florida</span>
+            </div>
 
             <h1 className="max-w-3xl text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl md:text-6xl xl:text-7xl">
               Professional Mobile
