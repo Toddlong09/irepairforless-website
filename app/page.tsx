@@ -4,7 +4,6 @@ import Services from "./components/Services";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Pricing from "./components/Pricing";
 import Reviews from "./components/Reviews";
-import Gallery from "./components/Gallery";
 import AppleDevices from "./components/AppleDevices";
 import Footer from "./components/Footer";
 import FloatingButtons from "./components/FloatingButtons";
@@ -24,7 +23,6 @@ export default function Home() {
       <AppleDevices />
       <Pricing />
       <Reviews />
-      <Gallery />
       <About />
       <FAQ />
       <Contact />
