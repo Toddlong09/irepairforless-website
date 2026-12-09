@@ -19,7 +19,8 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://irepairforless.com"),
 
   icons: {
-    icon: "/favicon.png",
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
     apple: "/favicon.png",
   },
 
