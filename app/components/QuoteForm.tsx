@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import { CreditCard } from "lucide-react";
 
 const deviceModels: Record<string, string[]> = {
   iPhone: [
@@ -177,9 +178,18 @@ export default function QuoteForm() {
           Get a Free Repair Quote
         </h2>
 
-        <p className="text-zinc-400 text-center mb-12">
+        <p className="text-zinc-400 text-center mb-8">
           Tell us about your device and we'll contact you as soon as possible.
         </p>
+
+        <div className="mb-8 flex items-center justify-center gap-3 rounded-2xl border border-zinc-800 bg-zinc-900/80 px-5 py-4 text-zinc-300">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-red-500/25 bg-red-500/10 text-red-500">
+            <CreditCard size={22} strokeWidth={1.8} aria-hidden="true" />
+          </span>
+          <p className="text-sm font-medium sm:text-base">
+            Convenient payment options: We accept debit and credit cards.
+          </p>
+        </div>
 
         <form
           onSubmit={handleSubmit}
