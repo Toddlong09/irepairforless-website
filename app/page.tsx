@@ -12,7 +12,6 @@ import Contact from "./components/Contact";
 import About from "./components/About";
 import RepairProcess from "./components/RepairProcess";
 import FAQ from "./components/FAQ";
-import QuoteForm from "./components/QuoteForm";
 
 export default function Home() {
   return (
@@ -28,7 +27,6 @@ export default function Home() {
       <Gallery />
       <About />
       <FAQ />
-      <QuoteForm />
       <Contact />
       <FloatingButtons />
       <Footer />
