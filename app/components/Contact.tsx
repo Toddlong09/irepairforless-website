@@ -1,4 +1,4 @@
-import { CreditCard, Mail, MapPin, Phone } from "lucide-react";
+import { CreditCard, Mail, MapPin, MessageSquare, Phone } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -13,26 +13,39 @@ export default function Contact() {
         </p>
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
-          <a
-            href="tel:+14076843730"
-            className="group rounded-2xl border border-zinc-800 bg-zinc-900 p-8 transition duration-300 hover:-translate-y-1 hover:border-red-500/60"
-          >
-            <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-red-500/25 bg-red-500/10 text-red-500 transition group-hover:bg-red-500/15">
+          <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-8 transition duration-300 hover:-translate-y-1 hover:border-red-500/40">
+            <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-red-500/25 bg-red-500/10 text-red-500">
               <Phone size={25} strokeWidth={1.8} aria-hidden="true" />
             </span>
-            <h3 className="mt-5 text-xl font-semibold text-white">Call</h3>
+            <h3 className="mt-5 text-xl font-semibold text-white">Call or Text</h3>
             <p className="mt-3 text-lg text-zinc-300">(407) 684-3730</p>
-          </a>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="tel:+14076843730"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-red-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
+              >
+                <Phone size={16} aria-hidden="true" />
+                Call
+              </a>
+              <a
+                href="sms:+14076843730"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-zinc-600 bg-zinc-800 px-5 py-3 text-sm font-semibold text-white transition hover:border-red-500/60 hover:bg-zinc-700"
+              >
+                <MessageSquare size={16} aria-hidden="true" />
+                Text
+              </a>
+            </div>
+          </div>
 
           <a
-            href="mailto:iRepairForLess@gmail.com"
+            href="mailto:info@irepairforless.com"
             className="group rounded-2xl border border-zinc-800 bg-zinc-900 p-8 transition duration-300 hover:-translate-y-1 hover:border-red-500/60"
           >
             <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-red-500/25 bg-red-500/10 text-red-500 transition group-hover:bg-red-500/15">
               <Mail size={25} strokeWidth={1.8} aria-hidden="true" />
             </span>
             <h3 className="mt-5 text-xl font-semibold text-white">Email</h3>
-            <p className="mt-3 break-all text-zinc-300">iRepairForLess@gmail.com</p>
+            <p className="mt-3 break-all text-zinc-300">info@irepairforless.com</p>
           </a>
 
           <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-8">
@@ -52,14 +65,6 @@ export default function Contact() {
             We accept debit and credit card payments.
           </p>
         </div>
-
-        <a
-          href="tel:+14076843730"
-          className="mt-10 inline-flex items-center justify-center rounded-full bg-red-600 px-10 py-4 font-semibold text-white transition hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-500"
-        >
-          <Phone size={18} strokeWidth={2} className="mr-2" aria-hidden="true" />
-          Call Now
-        </a>
       </div>
     </section>
   );
