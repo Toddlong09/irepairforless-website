@@ -66,40 +66,46 @@ export default function Footer() {
           <p className="mb-5 max-w-xs text-sm leading-6 text-zinc-400">
             See recent repairs, helpful updates, and what’s happening at iRepairForLess.
           </p>
-          <div className="flex flex-wrap gap-3">
+          <div className="flex flex-wrap gap-2.5">
             <a
               href="https://www.instagram.com/irepairforless/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="iRepairForLess on Instagram"
-              className="flex h-11 w-11 items-center justify-center rounded-xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition hover:-translate-y-1 hover:border-red-500 hover:text-red-400"
+              aria-label="Follow iRepairForLess on Instagram"
+              className="group inline-flex items-center gap-2.5 rounded-full border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-sm font-medium text-zinc-200 transition duration-200 hover:-translate-y-0.5 hover:border-red-500/70 hover:bg-red-950/40 hover:text-white"
             >
-              <Camera size={21} />
+              <Camera size={18} strokeWidth={2.1} className="text-red-400 transition group-hover:text-red-300" />
+              <span>Instagram</span>
+              <ArrowUpRight size={14} className="text-zinc-500 group-hover:text-red-300" />
             </a>
             <a
               href="https://www.facebook.com/irepairforless"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="iRepairForLess on Facebook"
-              className="flex h-11 w-11 items-center justify-center rounded-xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition hover:-translate-y-1 hover:border-red-500 hover:text-red-400"
+              aria-label="Follow iRepairForLess on Facebook"
+              className="group inline-flex items-center gap-2.5 rounded-full border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-sm font-medium text-zinc-200 transition duration-200 hover:-translate-y-0.5 hover:border-red-500/70 hover:bg-red-950/40 hover:text-white"
             >
-              <span aria-hidden="true" className="text-2xl font-extrabold leading-none">f</span>
+              <span aria-hidden="true" className="flex h-[18px] w-[18px] items-end justify-center rounded-sm bg-red-500/15 text-base font-bold leading-[18px] text-red-400">f</span>
+              <span>Facebook</span>
+              <ArrowUpRight size={14} className="text-zinc-500 group-hover:text-red-300" />
             </a>
             <a
               href="https://www.tiktok.com/@irepairforless"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="iRepairForLess on TikTok"
-              className="flex h-11 w-11 items-center justify-center rounded-xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition hover:-translate-y-1 hover:border-red-500 hover:text-red-400"
+              aria-label="Follow iRepairForLess on TikTok"
+              className="group inline-flex items-center gap-2.5 rounded-full border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-sm font-medium text-zinc-200 transition duration-200 hover:-translate-y-0.5 hover:border-red-500/70 hover:bg-red-950/40 hover:text-white"
             >
-              <Music2 size={21} />
+              <Music2 size={18} strokeWidth={2.1} className="text-red-400 transition group-hover:text-red-300" />
+              <span>TikTok</span>
+              <ArrowUpRight size={14} className="text-zinc-500 group-hover:text-red-300" />
             </a>
           </div>
           <a
             href="https://www.instagram.com/irepairforless/"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-zinc-300 transition hover:text-red-400"
+            className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-zinc-400 transition hover:text-red-400"
           >
             @iRepairForLess <ArrowUpRight size={15} />
           </a>
