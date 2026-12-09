@@ -9,6 +9,7 @@ import Contact from "./components/Contact";
 import About from "./components/About";
 import RepairProcess from "./components/RepairProcess";
 import FAQ from "./components/FAQ";
+import ServiceAreaWarranty from "./components/ServiceAreaWarranty";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       <WhyChooseUs />
       <Pricing />
       <RepairProcess />
+      <ServiceAreaWarranty />
       <Reviews />
       <About />
       <FAQ />
