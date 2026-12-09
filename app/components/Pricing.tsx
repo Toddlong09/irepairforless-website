@@ -4,24 +4,24 @@ const services = [
     description:
       "Cracked, damaged, or unresponsive display? Ask about professional screen replacement for your device.",
     image:
-      "https://images.pexels.com/photos/6755092/pexels-photo-6755092.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    alt: "Technician carefully repairing a smartphone at a professional workbench",
+      "https://images.pexels.com/photos/31884550/pexels-photo-31884550.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    alt: "Close-up photograph of a smartphone with a cracked screen resting on a blue repair mat; no people shown",
   },
   {
     title: "Battery Replacement",
     description:
       "If your battery drains quickly or no longer holds a charge, contact us to discuss replacement options.",
     image:
-      "https://images.pexels.com/photos/6755049/pexels-photo-6755049.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    alt: "Close-up of a technician working on an opened mobile device",
+      "https://images.pexels.com/photos/31862950/pexels-photo-31862950.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    alt: "Opened smartphone with its battery and internal components arranged on a blue repair mat with tools; no people shown",
   },
   {
     title: "Charging Port Repair",
     description:
       "Having trouble charging or connecting your device? Request an assessment for charging port issues.",
     image:
-      "https://images.pexels.com/photos/6754839/pexels-photo-6754839.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    alt: "Technician performing detailed smartphone repair under a microscope",
+      "https://images.pexels.com/photos/32932370/pexels-photo-32932370.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    alt: "Macro photograph of a smartphone charging port and speaker grille; no people shown",
   },
 ];
 
@@ -73,7 +73,7 @@ export default function Pricing() {
         </div>
 
         <p className="mt-6 text-center text-xs text-zinc-600">
-          Sample repair photography: Tima Miroshnichenko / Pexels.
+          Sample repair photography: Fotografia Lui Vlad, Harry Tucker, and Prashant Pacific / Pexels.
         </p>
       </div>
     </section>
