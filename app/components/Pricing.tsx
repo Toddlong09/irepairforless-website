@@ -70,7 +70,7 @@ export default function Pricing() {
                   {service.description}
                 </p>
                 <a
-                  href="#quote"
+                  href="#contact"
                   className="inline-flex w-full items-center justify-center rounded-xl bg-red-600 px-5 py-3 font-semibold text-white transition hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-500"
                 >
                   Request a Quote
