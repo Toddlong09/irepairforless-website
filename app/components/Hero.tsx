@@ -1,4 +1,4 @@
-import { Van } from "lucide-react";
+import { Truck } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -17,7 +17,7 @@ export default function Hero() {
             </span>
 
             <div className="mb-6 inline-flex max-w-full items-center gap-3 rounded-full border border-red-500/30 bg-red-950/40 px-4 py-2.5 text-sm font-medium text-red-300 sm:px-5 sm:text-base">
-              <Van size={23} strokeWidth={1.9} className="shrink-0" aria-hidden="true" />
+              <Truck size={23} strokeWidth={1.9} className="shrink-0" aria-hidden="true" />
               <span>Fully mobile — we come to you throughout Central Florida</span>
             </div>
 
