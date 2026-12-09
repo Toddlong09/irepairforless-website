@@ -128,16 +128,6 @@ const deviceModels: Record<string, string[]> = {
     "Other Apple Watch",
   ],
 
-  AirPods: [
-    "AirPods Pro",
-    "AirPods Pro (2nd Gen)",
-    "AirPods (4th Gen)",
-    "AirPods (3rd Gen)",
-    "AirPods (2nd Gen)",
-    "AirPods Max",
-    "Other AirPods",
-  ],
-
   Other: ["Other Device"],
 };
 
@@ -401,7 +391,6 @@ export default function QuoteForm() {
               <option value="iPad">iPad</option>
               <option value="MacBook">MacBook</option>
               <option value="Apple Watch">Apple Watch</option>
-              <option value="AirPods">AirPods</option>
               <option value="Other">Other</option>
             </select>
           </div>
