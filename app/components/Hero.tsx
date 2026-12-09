@@ -40,7 +40,7 @@ export default function Hero() {
                 Call Now
               </a>
               <a
-                href="#quote"
+                href="/quote"
                 className="inline-flex min-h-14 items-center justify-center rounded-full border border-zinc-600 bg-white/5 px-8 py-4 font-bold text-white transition hover:-translate-y-0.5 hover:border-red-500 hover:bg-red-500/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-500"
               >
                 Get a Free Quote
