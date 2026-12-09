@@ -1,3 +1,5 @@
+import { Star } from "lucide-react";
+
 export default function Reviews() {
   const reviews = [
     {
@@ -18,41 +20,50 @@ export default function Reviews() {
   ];
 
   return (
-   <section id="reviews" className="bg-black py-24 px-6">
-    
+    <section id="reviews" className="bg-black py-20 sm:py-24 px-6">
       <div className="max-w-6xl mx-auto text-center">
-
-        <h2 className="text-5xl font-bold mb-4">
+        <h2 className="text-4xl sm:text-5xl font-bold mb-4 tracking-tight">
           Customer Reviews
         </h2>
 
-        <p className="text-gray-400 mb-16">
+        <p className="text-gray-400 mb-12 sm:mb-14">
           Trusted by customers throughout Central Florida.
         </p>
 
-        <div className="grid md:grid-cols-3 gap-8">
-
+        <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
           {reviews.map((review, index) => (
-            <div
+            <article
               key={index}
-              className="bg-zinc-900 rounded-3xl p-8 border border-zinc-800 hover:border-red-500 transition"
+              className="group flex flex-col items-start text-left bg-gradient-to-b from-zinc-900 to-zinc-950 rounded-2xl p-7 sm:p-8 border border-white/10 hover:border-red-500/40 hover:-translate-y-1 transition-all duration-300"
             >
-              <div className="text-yellow-400 text-2xl mb-4">
-                ★★★★★
+              <div
+                className="flex items-center gap-1 mb-6 text-[#C7A56B]"
+                aria-label="5 out of 5 stars"
+              >
+                {Array.from({ length: 5 }).map((_, starIndex) => (
+                  <Star
+                    key={starIndex}
+                    size={17}
+                    strokeWidth={1.7}
+                    fill="currentColor"
+                    aria-hidden="true"
+                  />
+                ))}
               </div>
 
-              <p className="text-gray-300 mb-6 italic">
-                "{review.review}"
+              <p className="text-gray-300 leading-relaxed mb-8 flex-1">
+                “{review.review}”
               </p>
 
-              <h3 className="font-bold text-red-500">
-                {review.name}
-              </h3>
-            </div>
+              <div className="w-full pt-5 border-t border-white/10">
+                <h3 className="font-semibold text-white tracking-wide">
+                  {review.name}
+                </h3>
+                <p className="text-xs text-gray-500 mt-1">Customer</p>
+              </div>
+            </article>
           ))}
-
         </div>
-
       </div>
     </section>
   );
