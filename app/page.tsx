@@ -2,7 +2,6 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Pricing from "./components/Pricing";
-import QuoteForm from "./components/QuoteForm";
 import Reviews from "./components/Reviews";
 import Footer from "./components/Footer";
 import FloatingButtons from "./components/FloatingButtons";
@@ -19,7 +18,6 @@ export default function Home() {
       <Hero />
       <WhyChooseUs />
       <Pricing />
-      <QuoteForm />
       <RepairProcess />
       <ServiceAreaWarranty />
       <Reviews />
