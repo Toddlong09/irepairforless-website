@@ -201,7 +201,7 @@ export default function QuoteForm() {
   return (
     <section
       id="quote"
-      className="bg-zinc-950 py-24 px-6 text-white"
+      className="scroll-mt-28 bg-zinc-950 py-24 px-6 text-white"
     >
       <div className="max-w-3xl mx-auto">
 
