@@ -1,10 +1,8 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import Services from "./components/Services";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Pricing from "./components/Pricing";
 import Reviews from "./components/Reviews";
-import AppleDevices from "./components/AppleDevices";
 import Footer from "./components/Footer";
 import FloatingButtons from "./components/FloatingButtons";
 import Contact from "./components/Contact";
@@ -18,10 +16,8 @@ export default function Home() {
       <Navbar />
       <Hero />
       <WhyChooseUs />
-      <RepairProcess />
-      <Services />
-      <AppleDevices />
       <Pricing />
+      <RepairProcess />
       <Reviews />
       <About />
       <FAQ />
