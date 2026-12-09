@@ -3,8 +3,7 @@ import {
   Mail,
   Clock,
   MapPin,
-  Instagram,
-  Facebook,
+  Camera,
   Music2,
   ArrowUpRight,
 } from "lucide-react";
@@ -75,7 +74,7 @@ export default function Footer() {
               aria-label="iRepairForLess on Instagram"
               className="flex h-11 w-11 items-center justify-center rounded-xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition hover:-translate-y-1 hover:border-red-500 hover:text-red-400"
             >
-              <Instagram size={21} />
+              <Camera size={21} />
             </a>
             <a
               href="https://www.facebook.com/irepairforless"
@@ -84,7 +83,7 @@ export default function Footer() {
               aria-label="iRepairForLess on Facebook"
               className="flex h-11 w-11 items-center justify-center rounded-xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition hover:-translate-y-1 hover:border-red-500 hover:text-red-400"
             >
-              <Facebook size={21} />
+              <span aria-hidden="true" className="text-2xl font-extrabold leading-none">f</span>
             </a>
             <a
               href="https://www.tiktok.com/@irepairforless"
