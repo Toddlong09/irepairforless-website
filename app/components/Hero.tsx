@@ -6,7 +6,7 @@ export default function Hero() {
         <div className="absolute right-0 top-0 h-96 w-96 rounded-full bg-red-900/10 blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-5 pb-20 pt-28 sm:px-8 sm:pb-24 sm:pt-36">
+      <div className="mx-auto max-w-7xl px-5 pb-20 pt-40 sm:px-8 sm:pb-24 sm:pt-36">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div className="min-w-0">
             <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-red-300 sm:text-sm">
