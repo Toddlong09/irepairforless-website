@@ -20,7 +20,7 @@ const services = [
     description:
       "Having trouble charging or connecting your iPhone? Request an assessment for charging port issues.",
     image:
-      "https://media-assets.vanityfair.it/photos/614daae2ef12e1efaa70dc4a/1%3A1/w_858%2Ch_858%2Cc_limit/iphone2.jpg",
+      "/images/charging-port-iphone.jpeg",
     alt: "Close-up photograph of the bottom edge of an iPhone showing its Lightning charging port and speaker grilles",
   },
   {
@@ -28,7 +28,7 @@ const services = [
     description:
       "Need a MacBook screen replacement, battery service, or help with another issue? Contact us to discuss available repair options.",
     image:
-      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85",
+      "/images/macbook-repair.jpeg",
     alt: "Modern MacBook laptop displayed on a dark desk",
   },
 ];
