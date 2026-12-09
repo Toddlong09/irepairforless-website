@@ -1,84 +1,80 @@
+const services = [
+  {
+    title: "Screen Repair",
+    description:
+      "Cracked, damaged, or unresponsive display? Ask about professional screen replacement for your device.",
+    image:
+      "https://images.pexels.com/photos/6755092/pexels-photo-6755092.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    alt: "Technician carefully repairing a smartphone at a professional workbench",
+  },
+  {
+    title: "Battery Replacement",
+    description:
+      "If your battery drains quickly or no longer holds a charge, contact us to discuss replacement options.",
+    image:
+      "https://images.pexels.com/photos/6755049/pexels-photo-6755049.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    alt: "Close-up of a technician working on an opened mobile device",
+  },
+  {
+    title: "Charging Port Repair",
+    description:
+      "Having trouble charging or connecting your device? Request an assessment for charging port issues.",
+    image:
+      "https://images.pexels.com/photos/6754839/pexels-photo-6754839.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    alt: "Technician performing detailed smartphone repair under a microscope",
+  },
+];
+
 export default function Pricing() {
   return (
-    <section className="bg-zinc-950 py-24 px-6">
-      <div className="max-w-6xl mx-auto">
-
-        <h2 className="text-5xl font-bold text-center mb-4">
-          Starting Prices
+    <section className="bg-zinc-950 px-6 py-24">
+      <div className="mx-auto max-w-6xl">
+        <h2 className="mb-4 text-center text-4xl font-bold md:text-5xl">
+          Popular Repair Services
         </h2>
 
-        <p className="text-zinc-400 text-center mb-16">
-          Quality parts, professional installation, and mobile service throughout Central Florida.
+        <p className="mb-16 text-center text-zinc-400">
+          Professional mobile device repairs at your location throughout Central Florida.
+          Contact us for a quote based on your device and repair needs.
         </p>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {services.map((service) => (
+            <article
+              key={service.title}
+              className="group overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900 transition duration-300 hover:-translate-y-1 hover:border-red-500/60"
+            >
+              <div className="relative h-52 overflow-hidden bg-zinc-800">
+                <img
+                  src={service.image}
+                  alt={service.alt}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+              </div>
 
-          <div className="bg-zinc-900 rounded-2xl p-8 border border-zinc-800">
-            <h3 className="text-2xl font-bold mb-3">
-              📱 Screen Repair
-            </h3>
-
-            <p className="text-4xl font-bold text-red-500 mb-4">
-              From $40
-            </p>
-
-            <ul className="space-y-2 text-zinc-400 mb-8">
-              <li>✓ High-quality replacement parts</li>
-              <li>✓ Fast mobile service</li>
-              <li>✓ Warranty included</li>
-            </ul>
-
-            <button className="w-full bg-red-600 hover:bg-red-700 transition rounded-xl py-3 font-semibold">
-              Request Quote
-            </button>
-          </div>
-
-          <div className="bg-zinc-900 rounded-2xl p-8 border-2 border-red-600">
-            <div className="text-center text-red-500 font-bold mb-3">
-              MOST POPULAR
-            </div>
-
-            <h3 className="text-2xl font-bold mb-3">
-              🔋 Battery Replacement
-            </h3>
-
-            <p className="text-4xl font-bold text-red-500 mb-4">
-              From $50
-            </p>
-
-            <ul className="space-y-2 text-zinc-400 mb-8">
-              <li>✓ Premium battery</li>
-              <li>✓ Same-day service available</li>
-              <li>✓ Warranty included</li>
-            </ul>
-
-            <button className="w-full bg-red-600 hover:bg-red-700 transition rounded-xl py-3 font-semibold">
-              Request Quote
-            </button>
-          </div>
-
-          <div className="bg-zinc-900 rounded-2xl p-8 border border-zinc-800">
-            <h3 className="text-2xl font-bold mb-3">
-              ⚡ Charging Port Repair
-            </h3>
-
-            <p className="text-4xl font-bold text-red-500 mb-4">
-              Call
-            </p>
-
-            <ul className="space-y-2 text-zinc-400 mb-8">
-              <li>✓ Free diagnosis</li>
-              <li>✓ Professional repair</li>
-              <li>✓ Mobile service available</li>
-            </ul>
-
-            <button className="w-full bg-red-600 hover:bg-red-700 transition rounded-xl py-3 font-semibold">
-              Get Estimate
-            </button>
-          </div>
-
+              <div className="p-7">
+                <h3 className="mb-3 text-2xl font-bold text-white">
+                  {service.title}
+                </h3>
+                <p className="mb-7 leading-7 text-zinc-400">
+                  {service.description}
+                </p>
+                <a
+                  href="#quote"
+                  className="inline-flex w-full items-center justify-center rounded-xl bg-red-600 px-5 py-3 font-semibold text-white transition hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-500"
+                >
+                  Request a Quote
+                </a>
+              </div>
+            </article>
+          ))}
         </div>
 
+        <p className="mt-6 text-center text-xs text-zinc-600">
+          Sample repair photography: Tima Miroshnichenko / Pexels.
+        </p>
       </div>
     </section>
   );
