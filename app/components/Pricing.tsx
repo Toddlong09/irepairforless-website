@@ -20,8 +20,8 @@ const services = [
     description:
       "Having trouble charging or connecting your device? Request an assessment for charging port issues.",
     image:
-      "https://images.pexels.com/photos/32932370/pexels-photo-32932370.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    alt: "Macro photograph of a smartphone charging port and speaker grille; no people shown",
+      "https://media-assets.vanityfair.it/photos/614daae2ef12e1efaa70dc4a/1%3A1/w_858%2Ch_858%2Cc_limit/iphone2.jpg",
+    alt: "Close-up photograph of the bottom edge of an iPhone showing its Lightning charging port and speaker grilles",
   },
 ];
 
@@ -71,10 +71,6 @@ export default function Pricing() {
             </article>
           ))}
         </div>
-
-        <p className="mt-6 text-center text-xs text-zinc-600">
-          Sample repair photography: Fotografia Lui Vlad, Harry Tucker, and Prashant Pacific / Pexels.
-        </p>
       </div>
     </section>
   );
