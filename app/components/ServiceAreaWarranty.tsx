@@ -3,11 +3,11 @@ import { MapPin, ShieldCheck } from "lucide-react";
 const serviceAreas = [
   {
     county: "Polk County",
-    cities: ["Davenport", "Haines City", "Winter Haven", "Lakeland"],
+    cities: ["Davenport", "Haines City"],
   },
   {
     county: "Orange County",
-    cities: ["Orlando", "Winter Park", "Apopka", "Ocoee", "Winter Garden"],
+    cities: ["Orlando", "Winter Park", "Apopka", "Ocoee", "Winter Garden", "Lake Buena Vista"],
   },
   {
     county: "Osceola County",
@@ -15,7 +15,7 @@ const serviceAreas = [
   },
   {
     county: "Seminole County",
-    cities: ["Altamonte Springs", "Sanford"],
+    cities: ["Altamonte Springs", "Sanford", "Oviedo"],
   },
   {
     county: "Lake County",
