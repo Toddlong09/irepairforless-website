@@ -42,15 +42,15 @@ export default function Hero() {
 
             <div className="mt-10 grid grid-cols-3 gap-2 border-t border-zinc-800 pt-7 sm:mt-14 sm:gap-4 sm:pt-8">
               <div className="min-w-0">
-                <p className="text-2xl font-extrabold tracking-tight text-red-500 sm:text-3xl md:text-4xl">
-                  15+
+                <p className="text-xl font-extrabold tracking-tight text-red-500 sm:text-2xl md:text-3xl">
+                  Local
                 </p>
                 <p className="mt-1 text-xs leading-5 text-zinc-400 sm:text-sm">
-                  Years of experience
+                  Central Florida service
                 </p>
               </div>
               <div className="min-w-0 border-x border-zinc-800 px-2 sm:px-4">
-                <p className="text-xl font-extrabold tracking-tight text-red-500 sm:text-3xl md:text-4xl">
+                <p className="text-xl font-extrabold tracking-tight text-red-500 sm:text-2xl md:text-3xl">
                   Mobile
                 </p>
                 <p className="mt-1 text-xs leading-5 text-zinc-400 sm:text-sm">
@@ -58,11 +58,11 @@ export default function Hero() {
                 </p>
               </div>
               <div className="min-w-0 pl-1 sm:pl-2">
-                <p className="text-2xl font-extrabold tracking-tight text-red-500 sm:text-3xl md:text-4xl">
-                  5★
+                <p className="text-xl font-extrabold tracking-tight text-red-500 sm:text-2xl md:text-3xl">
+                  Direct
                 </p>
                 <p className="mt-1 text-xs leading-5 text-zinc-400 sm:text-sm">
-                  Customer care
+                  Personal customer service
                 </p>
               </div>
             </div>
