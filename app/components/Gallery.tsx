@@ -139,7 +139,7 @@ export default function Gallery() {
     },
   ];
 
-  const visibleRepairs = showAll ? repairs : repairs.slice(0, 6);
+  const visibleRepairs = showAll ? repairs : repairs.slice(0, 4);
 
   return (
     <section id="gallery" className="bg-zinc-950 py-24 px-6">
@@ -153,43 +153,40 @@ export default function Gallery() {
           Check out some of the real devices repaired by iRepairForLess.
         </p>
 
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {visibleRepairs.map((repair, index) => (
             <div
               key={repair.image}
-              className="bg-zinc-900 rounded-2xl overflow-hidden shadow-lg border border-zinc-800 hover:border-red-500/40 hover:shadow-red-500/20 transition-all duration-300 hover:-translate-y-1"
+              className="group overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900 transition duration-300 hover:-translate-y-1 hover:border-red-500/50"
             >
 
-              <div className="relative w-full h-80 bg-black">
+              <div className="relative h-52 w-full bg-black sm:h-56">
                 <Image
                   src={repair.image}
                   alt={repair.title}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-contain p-2"
+                  className="object-cover transition duration-500 group-hover:scale-[1.03]"
                 />
               </div>
 
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-white mb-2">
+              <div className="px-4 py-3">
+                <h3 className="text-base font-semibold text-white">
                   {repair.title}
                 </h3>
 
-                <p className="text-zinc-400">
-                  {repair.description}
-                </p>
               </div>
 
             </div>
           ))}
         </div>
 
-        {repairs.length > 6 && (
+        {repairs.length > 4 && (
           <div className="flex justify-center mt-12">
             <button
               type="button"
               onClick={() => setShowAll((current) => !current)}
-              className="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-full transition-all duration-300 hover:scale-105"
+              className="rounded-full bg-red-600 px-8 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
             >
               {showAll ? "Show Less" : "See More Repairs"}
             </button>
