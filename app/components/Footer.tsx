@@ -42,10 +42,6 @@ export default function Footer() {
               <Clock size={17} className="shrink-0 text-red-500" />
               <span>Sunday: By appointment</span>
             </div>
-            <div className="flex items-start gap-3">
-              <MapPin size={17} className="mt-0.5 shrink-0 text-red-500" />
-              <span>Serving Polk, Orange &amp; Osceola Counties</span>
-            </div>
           </div>
         </div>
 
